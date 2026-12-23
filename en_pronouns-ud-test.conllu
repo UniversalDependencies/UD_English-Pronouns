@@ -3019,7 +3019,7 @@
 # previous = Which should I take?
 # comment = imperative
 1	Take	take	VERB	VB	Mood=Imp|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	1	nsubj	_	SpaceAfter=No
+2	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	1	obj	_	SpaceAfter=No
 3	.	.	PUNCT	.	_	1	punct	_	_
 
 # sent_id = 267
@@ -3027,7 +3027,7 @@
 # previous = Which should I take?
 # comment = imperative
 1	Take	take	VERB	VB	Mood=Imp|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	1	nsubj	_	SpaceAfter=No
+2	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	1	obj	_	SpaceAfter=No
 3	.	.	PUNCT	.	_	1	punct	_	_
 
 # sent_id = 268
@@ -3035,7 +3035,7 @@
 # previous = Which should I take?
 # comment = imperative
 1	Take	take	VERB	VB	Mood=Imp|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	1	nsubj	_	SpaceAfter=No
+2	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	1	obj	_	SpaceAfter=No
 3	.	.	PUNCT	.	_	1	punct	_	_
 
 # sent_id = 269
@@ -3043,7 +3043,7 @@
 # previous = Which should I take?
 # comment = imperative
 1	Take	take	VERB	VB	Mood=Imp|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	1	nsubj	_	SpaceAfter=No
+2	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	1	obj	_	SpaceAfter=No
 3	.	.	PUNCT	.	_	1	punct	_	_
 
 # sent_id = 270
@@ -3051,7 +3051,7 @@
 # previous = Which should I take?
 # comment = imperative
 1	Take	take	VERB	VB	Mood=Imp|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	1	nsubj	_	SpaceAfter=No
+2	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	1	obj	_	SpaceAfter=No
 3	.	.	PUNCT	.	_	1	punct	_	_
 
 # sent_id = 271
