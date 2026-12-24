@@ -2637,7 +2637,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
-5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
+5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 232
@@ -2648,7 +2648,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
-5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
+5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 233
@@ -2659,7 +2659,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
-5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
+5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 234
@@ -2670,7 +2670,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
-5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
+5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 235
@@ -2681,7 +2681,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
-5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
+5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 236
