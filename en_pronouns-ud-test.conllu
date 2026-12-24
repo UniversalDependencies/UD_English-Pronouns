@@ -1475,7 +1475,7 @@
 # comment = direct object of irregular infinitive verb (see) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -1485,7 +1485,7 @@
 # comment = direct object of irregular infinitive verb (see) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -1495,7 +1495,7 @@
 # comment = direct object of irregular infinitive verb (see) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -1505,7 +1505,7 @@
 # comment = direct object of irregular infinitive verb (see) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -1515,7 +1515,7 @@
 # comment = direct object of irregular infinitive verb (see) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -1525,7 +1525,7 @@
 # comment = direct object of regular infinitive verb (clean) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	cleaning	clean	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	cleaning	clean	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -1535,7 +1535,7 @@
 # comment = direct object of regular infinitive verb (clean) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	cleaning	clean	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	cleaning	clean	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -1545,7 +1545,7 @@
 # comment = direct object of regular infinitive verb (clean) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	cleaning	clean	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	cleaning	clean	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -1555,7 +1555,7 @@
 # comment = direct object of regular infinitive verb (clean) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	cleaning	clean	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	cleaning	clean	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -1565,7 +1565,7 @@
 # comment = direct object of regular infinitive verb (clean) in complement of regular verb (like)
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	cleaning	clean	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	cleaning	clean	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obj	_	SpaceAfter=No
 5	.	.	PUNCT	.	_	2	punct	_	_
 
@@ -2260,7 +2260,7 @@
 # comment = with orphaned dependent preceding due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	especially	especially	ADV	RB	_	7	orphan	_	_
@@ -2273,7 +2273,7 @@
 # comment = with orphaned dependent preceding due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	especially	especially	ADV	RB	_	7	orphan	_	_
@@ -2286,7 +2286,7 @@
 # comment = with orphaned dependent preceding due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	especially	especially	ADV	RB	_	7	orphan	_	_
@@ -2299,7 +2299,7 @@
 # comment = with orphaned dependent preceding due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	especially	especially	ADV	RB	_	7	orphan	_	_
@@ -2312,7 +2312,7 @@
 # comment = with orphaned dependent preceding due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	especially	especially	ADV	RB	_	7	orphan	_	_
@@ -2325,7 +2325,7 @@
 # comment = with orphaned following dependent due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	conj	_	_
@@ -2338,7 +2338,7 @@
 # comment = with orphaned following dependent due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	conj	_	_
@@ -2351,7 +2351,7 @@
 # comment = with orphaned following dependent due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	conj	_	_
@@ -2364,7 +2364,7 @@
 # comment = with orphaned following dependent due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	conj	_	_
@@ -2377,7 +2377,7 @@
 # comment = with orphaned following dependent due to verb ellipsis in conjunction
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	2	xcomp	_	_
+3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	_	_
 6	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	2	conj	_	_
@@ -2636,7 +2636,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	using	use	VERB	VBG	VerbForm=Ger	3	advcl	_	_
+4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
@@ -2647,7 +2647,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	using	use	VERB	VBG	VerbForm=Ger	3	advcl	_	_
+4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
@@ -2658,7 +2658,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	using	use	VERB	VBG	VerbForm=Ger	3	advcl	_	_
+4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
@@ -2669,7 +2669,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	using	use	VERB	VBG	VerbForm=Ger	3	advcl	_	_
+4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
@@ -2680,7 +2680,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	using	use	VERB	VBG	VerbForm=Ger	3	advcl	_	_
+4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
 
