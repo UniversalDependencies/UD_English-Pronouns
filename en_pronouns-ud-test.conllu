@@ -935,7 +935,7 @@
 # comment = copular subject with adjective
 1	Hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
-3	nice	nice	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	nice	nice	ADJ	JJ	Degree=Pos	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 87
@@ -944,7 +944,7 @@
 # comment = copular subject with adjective
 1	His	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
-3	nice	nice	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	nice	nice	ADJ	JJ	Degree=Pos	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 88
@@ -953,7 +953,7 @@
 # comment = copular subject with adjective
 1	Theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
-3	nice	nice	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	nice	nice	ADJ	JJ	Degree=Pos	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 89
@@ -962,7 +962,7 @@
 # comment = copular subject with adjective
 1	Mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
-3	nice	nice	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	nice	nice	ADJ	JJ	Degree=Pos	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 90
@@ -971,7 +971,7 @@
 # comment = copular subject with adjective
 1	Yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
-3	nice	nice	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	nice	nice	ADJ	JJ	Degree=Pos	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 91
@@ -1112,7 +1112,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	iobj	_	_
-5	fresh	fresh	ADJ	JJ	_	6	amod	_	_
+5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
 7	.	.	PUNCT	.	_	3	punct	_	_
 
@@ -1124,7 +1124,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	iobj	_	_
-5	fresh	fresh	ADJ	JJ	_	6	amod	_	_
+5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
 7	.	.	PUNCT	.	_	3	punct	_	_
 
@@ -1136,7 +1136,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	iobj	_	_
-5	fresh	fresh	ADJ	JJ	_	6	amod	_	_
+5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
 7	.	.	PUNCT	.	_	3	punct	_	_
 
@@ -1148,7 +1148,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	iobj	_	_
-5	fresh	fresh	ADJ	JJ	_	6	amod	_	_
+5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
 7	.	.	PUNCT	.	_	3	punct	_	_
 
@@ -1160,7 +1160,7 @@
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	iobj	_	_
-5	fresh	fresh	ADJ	JJ	_	6	amod	_	_
+5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
 7	.	.	PUNCT	.	_	3	punct	_	_
 
@@ -2516,7 +2516,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	fresh	fresh	ADJ	JJ	_	5	amod	_	_
+4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
 7	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
@@ -2529,7 +2529,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	fresh	fresh	ADJ	JJ	_	5	amod	_	_
+4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
 7	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
@@ -2542,7 +2542,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	fresh	fresh	ADJ	JJ	_	5	amod	_	_
+4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
 7	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
@@ -2555,7 +2555,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	fresh	fresh	ADJ	JJ	_	5	amod	_	_
+4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
 7	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
@@ -2568,7 +2568,7 @@
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
 3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	fresh	fresh	ADJ	JJ	_	5	amod	_	_
+4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
 7	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
