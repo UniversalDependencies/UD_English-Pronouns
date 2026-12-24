@@ -2466,7 +2466,7 @@
 1-2	Hers'll	_	_	_	_	_	_	_	_
 1	Hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	'll	will	AUX	MD	VerbForm=Fin	3	aux	_	_
-3	do	do	VERB	VB	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	do	do	VERB	VB	VerbForm=Inf	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 217
@@ -2476,7 +2476,7 @@
 1-2	His'll	_	_	_	_	_	_	_	_
 1	His	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	'll	will	AUX	MD	VerbForm=Fin	3	aux	_	_
-3	do	do	VERB	VB	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	do	do	VERB	VB	VerbForm=Inf	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 218
@@ -2486,7 +2486,7 @@
 1-2	Theirs'll	_	_	_	_	_	_	_	_
 1	Theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	'll	will	AUX	MD	VerbForm=Fin	3	aux	_	_
-3	do	do	VERB	VB	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	do	do	VERB	VB	VerbForm=Inf	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 219
@@ -2496,7 +2496,7 @@
 1-2	Mine'll	_	_	_	_	_	_	_	_
 1	Mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	'll	will	AUX	MD	VerbForm=Fin	3	aux	_	_
-3	do	do	VERB	VB	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	do	do	VERB	VB	VerbForm=Inf	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 220
@@ -2506,7 +2506,7 @@
 1-2	Yours'll	_	_	_	_	_	_	_	_
 1	Yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	nsubj	_	_
 2	'll	will	AUX	MD	VerbForm=Fin	3	aux	_	_
-3	do	do	VERB	VB	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	do	do	VERB	VB	VerbForm=Inf	0	root	_	SpaceAfter=No
 4	.	.	PUNCT	.	_	3	punct	_	_
 
 # sent_id = 221
