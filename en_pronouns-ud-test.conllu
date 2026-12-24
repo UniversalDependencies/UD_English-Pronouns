@@ -1110,7 +1110,7 @@
 # comment = indirect object (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	iobj	_	_
 5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
@@ -1122,7 +1122,7 @@
 # comment = indirect object (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	iobj	_	_
 5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
@@ -1134,7 +1134,7 @@
 # comment = indirect object (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	iobj	_	_
 5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
@@ -1146,7 +1146,7 @@
 # comment = indirect object (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	iobj	_	_
 5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
@@ -1158,7 +1158,7 @@
 # comment = indirect object (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	iobj	_	_
 5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	_
 6	paint	paint	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
@@ -1215,7 +1215,7 @@
 # comment = subject of regular verb (clean) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1228,7 +1228,7 @@
 # comment = subject of regular verb (clean) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1241,7 +1241,7 @@
 # comment = subject of regular verb (clean) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1254,7 +1254,7 @@
 # comment = subject of regular verb (clean) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1267,7 +1267,7 @@
 # comment = subject of regular verb (clean) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1280,7 +1280,7 @@
 # comment = subject of irregular verb (sell) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1293,7 +1293,7 @@
 # comment = subject of irregular verb (sell) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1306,7 +1306,7 @@
 # comment = subject of irregular verb (sell) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1319,7 +1319,7 @@
 # comment = subject of irregular verb (sell) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1332,7 +1332,7 @@
 # comment = subject of irregular verb (sell) in complement of regular verb (like)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	liked	like	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	liked	like	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1345,7 +1345,7 @@
 # comment = subject of regular verb (clean) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1358,7 +1358,7 @@
 # comment = subject of regular verb (clean) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1371,7 +1371,7 @@
 # comment = subject of regular verb (clean) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1384,7 +1384,7 @@
 # comment = subject of regular verb (clean) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1397,7 +1397,7 @@
 # comment = subject of regular verb (clean) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1410,7 +1410,7 @@
 # comment = subject of irregular verb (sell) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1423,7 +1423,7 @@
 # comment = subject of irregular verb (sell) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1436,7 +1436,7 @@
 # comment = subject of irregular verb (sell) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1449,7 +1449,7 @@
 # comment = subject of irregular verb (sell) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -1462,7 +1462,7 @@
 # comment = subject of irregular verb (sell) in complement of irregular verb (know)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealers	dealer	NOUN	NNS	Number=Plur	3	nsubj	_	_
-3	knew	know	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	6	mark	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	6	nsubj	_	_
 6	sold	sell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	_	_
@@ -2515,7 +2515,7 @@
 # comment = "to" version of ditransitive verb (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
@@ -2528,7 +2528,7 @@
 # comment = "to" version of ditransitive verb (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
@@ -2541,7 +2541,7 @@
 # comment = "to" version of ditransitive verb (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
@@ -2554,7 +2554,7 @@
 # comment = "to" version of ditransitive verb (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
@@ -2567,7 +2567,7 @@
 # comment = "to" version of ditransitive verb (dative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	gave	give	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	fresh	fresh	ADJ	JJ	Degree=Pos	5	amod	_	_
 5	paint	paint	NOUN	NN	Number=Sing	3	obj	_	_
 6	to	to	ADP	IN	_	7	case	_	_
@@ -2580,7 +2580,7 @@
 # comment = Non-core argument (locative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	walked	walk	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	walked	walk	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	to	to	ADP	IN	_	5	case	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2591,7 +2591,7 @@
 # comment = Non-core argument (locative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	walked	walk	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	walked	walk	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	to	to	ADP	IN	_	5	case	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2602,7 +2602,7 @@
 # comment = Non-core argument (locative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	walked	walk	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	walked	walk	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	to	to	ADP	IN	_	5	case	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2613,7 +2613,7 @@
 # comment = Non-core argument (locative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	walked	walk	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	walked	walk	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	to	to	ADP	IN	_	5	case	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2624,7 +2624,7 @@
 # comment = Non-core argument (locative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	walked	walk	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	walked	walk	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	to	to	ADP	IN	_	5	case	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2635,7 +2635,7 @@
 # comment = Non-core argument (instrumental)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	drove	drive	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2646,7 +2646,7 @@
 # comment = Non-core argument (instrumental)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	drove	drive	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2657,7 +2657,7 @@
 # comment = Non-core argument (instrumental)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	drove	drive	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2668,7 +2668,7 @@
 # comment = Non-core argument (instrumental)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	drove	drive	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2679,7 +2679,7 @@
 # comment = Non-core argument (instrumental)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	drove	drive	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	drove	drive	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	4	obj	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2690,7 +2690,7 @@
 # comment = Non-core argument (comitative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	went	go	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	went	go	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	with	with	ADP	IN	_	5	case	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2701,7 +2701,7 @@
 # comment = Non-core argument (comitative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	went	go	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	went	go	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	with	with	ADP	IN	_	5	case	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2712,7 +2712,7 @@
 # comment = Non-core argument (comitative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	went	go	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	went	go	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	with	with	ADP	IN	_	5	case	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2723,7 +2723,7 @@
 # comment = Non-core argument (comitative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	went	go	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	went	go	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	with	with	ADP	IN	_	5	case	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2734,7 +2734,7 @@
 # comment = Non-core argument (comitative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	went	go	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	went	go	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	with	with	ADP	IN	_	5	case	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2745,7 +2745,7 @@
 # comment = Non-core argument (adessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	waited	wait	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	waited	wait	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	at	at	ADP	IN	_	5	case	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2756,7 +2756,7 @@
 # comment = Non-core argument (adessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	waited	wait	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	waited	wait	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	at	at	ADP	IN	_	5	case	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2767,7 +2767,7 @@
 # comment = Non-core argument (adessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	waited	wait	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	waited	wait	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	at	at	ADP	IN	_	5	case	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2778,7 +2778,7 @@
 # comment = Non-core argument (adessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	waited	wait	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	waited	wait	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	at	at	ADP	IN	_	5	case	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2789,7 +2789,7 @@
 # comment = Non-core argument (adessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	waited	wait	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	waited	wait	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	at	at	ADP	IN	_	5	case	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2800,7 +2800,7 @@
 # comment = Non-core argument (illative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	got	get	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	got	get	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	into	into	ADP	IN	_	5	case	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2811,7 +2811,7 @@
 # comment = Non-core argument (illative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	got	get	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	got	get	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	into	into	ADP	IN	_	5	case	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2822,7 +2822,7 @@
 # comment = Non-core argument (illative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	got	get	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	got	get	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	into	into	ADP	IN	_	5	case	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2833,7 +2833,7 @@
 # comment = Non-core argument (illative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	got	get	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	got	get	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	into	into	ADP	IN	_	5	case	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2844,7 +2844,7 @@
 # comment = Non-core argument (illative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	got	get	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	got	get	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	into	into	ADP	IN	_	5	case	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2855,7 +2855,7 @@
 # comment = Non-core argument (ellative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	came	come	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	came	come	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	from	from	ADP	IN	_	5	case	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2866,7 +2866,7 @@
 # comment = Non-core argument (ellative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	came	come	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	came	come	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	from	from	ADP	IN	_	5	case	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2877,7 +2877,7 @@
 # comment = Non-core argument (ellative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	came	come	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	came	come	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	from	from	ADP	IN	_	5	case	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2888,7 +2888,7 @@
 # comment = Non-core argument (ellative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	came	come	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	came	come	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	from	from	ADP	IN	_	5	case	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2899,7 +2899,7 @@
 # comment = Non-core argument (ellative)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	came	come	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	came	come	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	from	from	ADP	IN	_	5	case	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2910,7 +2910,7 @@
 # comment = Non-core argument (superessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	sat	sit	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	sat	sit	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	on	on	ADP	IN	_	5	case	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2921,7 +2921,7 @@
 # comment = Non-core argument (superessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	sat	sit	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	sat	sit	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	on	on	ADP	IN	_	5	case	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2932,7 +2932,7 @@
 # comment = Non-core argument (superessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	sat	sit	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	sat	sit	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	on	on	ADP	IN	_	5	case	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2943,7 +2943,7 @@
 # comment = Non-core argument (superessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	sat	sit	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	sat	sit	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	on	on	ADP	IN	_	5	case	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2954,7 +2954,7 @@
 # comment = Non-core argument (superessive)
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	sat	sit	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	sat	sit	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	on	on	ADP	IN	_	5	case	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	3	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	_	3	punct	_	_
@@ -2965,7 +2965,7 @@
 # comment = subjunctive
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	recommended	recommend	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	recommended	recommend	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	7	mark	_	_
 5	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	nsubj:pass	_	_
 6	get	get	AUX	VB	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:pass	_	_
@@ -2978,7 +2978,7 @@
 # comment = subjunctive
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	recommended	recommend	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	recommended	recommend	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	7	mark	_	_
 5	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	nsubj:pass	_	_
 6	get	get	AUX	VB	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:pass	_	_
@@ -2991,7 +2991,7 @@
 # comment = subjunctive
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	recommended	recommend	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	recommended	recommend	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	7	mark	_	_
 5	theirs	their	PRON	PRP	Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	nsubj:pass	_	_
 6	get	get	AUX	VB	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:pass	_	_
@@ -3004,7 +3004,7 @@
 # comment = subjunctive
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	recommended	recommend	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	recommended	recommend	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	7	mark	_	_
 5	mine	my	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	7	nsubj:pass	_	_
 6	get	get	AUX	VB	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:pass	_	_
@@ -3017,7 +3017,7 @@
 # comment = subjunctive
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
 2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
-3	recommended	recommend	VERB	VBD	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+3	recommended	recommend	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	that	that	SCONJ	IN	_	7	mark	_	_
 5	yours	your	PRON	PRP	Gender=Neut|Number=Sing|Person=2|Poss=Yes|PronType=Prs	7	nsubj:pass	_	_
 6	get	get	AUX	VB	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:pass	_	_
