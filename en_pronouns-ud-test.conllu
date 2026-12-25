@@ -3199,3 +3199,83 @@
 2	broke	break	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No
 3	.	.	PUNCT	.	_	2	punct	_	_
 
+# sent_id = 286
+# text = The dealer cleaned his van, and the mechanic hers.
+# previous = Who cleaned Alex's van?
+# comment = object remnant as orphan after verb ellipsis in conjunction
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
+2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
+3	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	nmod:poss	_	_
+5	van	van	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	_
+7	and	and	CCONJ	CC	_	9	cc	_	_
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	_
+9	mechanic	mechanic	NOUN	NN	Number=Sing	3	conj	_	_
+10	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	orphan	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = 287
+# text = The dealer cleaned their van, and the mechanic his.
+# previous = Who cleaned Alex's van?
+# comment = object remnant as orphan after verb ellipsis in conjunction
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
+2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
+3	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	5	nmod:poss	_	_
+5	van	van	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	_
+7	and	and	CCONJ	CC	_	9	cc	_	_
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	_
+9	mechanic	mechanic	NOUN	NN	Number=Sing	3	conj	_	_
+10	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	orphan	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = 288
+# text = The dealer cleaned my van, and the mechanic theirs.
+# previous = Who cleaned Alex's van?
+# comment = object remnant as orphan after verb ellipsis in conjunction
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
+2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
+3	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	5	nmod:poss	_	_
+5	van	van	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	_
+7	and	and	CCONJ	CC	_	9	cc	_	_
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	_
+9	mechanic	mechanic	NOUN	NN	Number=Sing	3	conj	_	_
+10	theirs	their	PRON	PRP	Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	orphan	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = 289
+# text = The dealer cleaned your van, and the mechanic mine.
+# previous = Who cleaned your van?
+# comment = object remnant as orphan after verb ellipsis in conjunction
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
+2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
+3	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	your	your	PRON	PRP$	Case=Gen|Number=Sing|Person=2|Poss=Yes|PronType=Prs	5	nmod:poss	_	_
+5	van	van	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	_
+7	and	and	CCONJ	CC	_	9	cc	_	_
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	_
+9	mechanic	mechanic	NOUN	NN	Number=Sing	3	conj	_	_
+10	mine	my	PRON	PRP	Number=Sing|Person=1|Poss=Yes|PronType=Prs	9	orphan	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	_
+
+# sent_id = 290
+# text = The dealer cleaned her van, and the mechanic yours.
+# previous = Who cleaned my van?
+# comment = object remnant as orphan after verb ellipsis in conjunction
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	_
+2	dealer	dealer	NOUN	NN	Number=Sing	3	nsubj	_	_
+3	cleaned	clean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	nmod:poss	_	_
+5	van	van	NOUN	NN	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	_
+7	and	and	CCONJ	CC	_	9	cc	_	_
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	_
+9	mechanic	mechanic	NOUN	NN	Number=Sing	3	conj	_	_
+10	yours	your	PRON	PRP	Number=Sing|Person=2|Poss=Yes|PronType=Prs	9	orphan	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	_
+
