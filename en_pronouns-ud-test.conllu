@@ -2257,131 +2257,131 @@
 # sent_id = 201
 # text = Dealers like seeing cars, especially hers.
 # previous = What did the dealers like doing with Alex's cars?
-# comment = with orphaned dependent preceding due to verb ellipsis in conjunction
+# comment = with preceding focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	especially	especially	ADV	RB	_	7	orphan	_	_
-7	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	conj	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	_
+6	especially	especially	ADV	RB	_	7	advmod	_	_
+7	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	appos	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 202
 # text = Dealers like seeing cars, especially his.
 # previous = What did the dealers like doing with Alex's cars?
-# comment = with orphaned dependent preceding due to verb ellipsis in conjunction
+# comment = with preceding focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	especially	especially	ADV	RB	_	7	orphan	_	_
-7	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	conj	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	_
+6	especially	especially	ADV	RB	_	7	advmod	_	_
+7	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	appos	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 203
 # text = Dealers like seeing cars, especially theirs.
 # previous = What did the dealers like doing with Alex's cars?
-# comment = with orphaned dependent preceding due to verb ellipsis in conjunction
+# comment = with preceding focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	especially	especially	ADV	RB	_	7	orphan	_	_
-7	theirs	their	PRON	PRP	Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	conj	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	_
+6	especially	especially	ADV	RB	_	7	advmod	_	_
+7	theirs	their	PRON	PRP	Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	appos	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 204
 # text = Dealers like seeing cars, especially mine.
 # previous = What did the dealers like doing with your cars?
-# comment = with orphaned dependent preceding due to verb ellipsis in conjunction
+# comment = with preceding focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	especially	especially	ADV	RB	_	7	orphan	_	_
-7	mine	my	PRON	PRP	Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	conj	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	_
+6	especially	especially	ADV	RB	_	7	advmod	_	_
+7	mine	my	PRON	PRP	Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	appos	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 205
 # text = Dealers like seeing cars, especially yours.
 # previous = What did the dealers like doing with my cars?
-# comment = with orphaned dependent preceding due to verb ellipsis in conjunction
+# comment = with preceding focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	especially	especially	ADV	RB	_	7	orphan	_	_
-7	yours	your	PRON	PRP	Number=Sing|Person=2|Poss=Yes|PronType=Prs	2	conj	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	_
+6	especially	especially	ADV	RB	_	7	advmod	_	_
+7	yours	your	PRON	PRP	Number=Sing|Person=2|Poss=Yes|PronType=Prs	4	appos	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 206
 # text = Dealers like seeing cars, hers especially.
 # previous = What did the dealers like doing with Alex's cars?
-# comment = with orphaned following dependent due to verb ellipsis in conjunction
+# comment = with following focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	conj	_	_
-7	especially	especially	ADV	RB	_	6	orphan	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	_
+6	hers	her	PRON	PRP	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	appos	_	_
+7	especially	especially	ADV	RB	_	6	advmod	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 207
 # text = Dealers like seeing cars, his especially.
 # previous = What did the dealers like doing with Alex's cars?
-# comment = with orphaned following dependent due to verb ellipsis in conjunction
+# comment = with following focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	conj	_	_
-7	especially	especially	ADV	RB	_	6	orphan	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	_
+6	his	his	PRON	PRP	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	appos	_	_
+7	especially	especially	ADV	RB	_	6	advmod	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 208
 # text = Dealers like seeing cars, theirs especially.
 # previous = What did the dealers like doing with Alex's cars?
-# comment = with orphaned following dependent due to verb ellipsis in conjunction
+# comment = with following focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	theirs	their	PRON	PRP	Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	conj	_	_
-7	especially	especially	ADV	RB	_	6	orphan	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	_
+6	theirs	their	PRON	PRP	Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	appos	_	_
+7	especially	especially	ADV	RB	_	6	advmod	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 209
 # text = Dealers like seeing cars, mine especially.
 # previous = What did the dealers like doing with your cars?
-# comment = with orphaned following dependent due to verb ellipsis in conjunction
+# comment = with following focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	mine	my	PRON	PRP	Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	conj	_	_
-7	especially	especially	ADV	RB	_	6	orphan	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	_
+6	mine	my	PRON	PRP	Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	appos	_	_
+7	especially	especially	ADV	RB	_	6	advmod	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 210
 # text = Dealers like seeing cars, yours especially.
 # previous = What did the dealers like doing with my cars?
-# comment = with orphaned following dependent due to verb ellipsis in conjunction
+# comment = with following focus adverb on an appositive object
 1	Dealers	dealer	NOUN	NNS	Number=Plur	2	nsubj	_	_
 2	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	seeing	see	VERB	VBG	VerbForm=Ger	2	xcomp	_	_
 4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No
-5	,	,	PUNCT	,	_	2	punct	_	_
-6	yours	your	PRON	PRP	Number=Sing|Person=2|Poss=Yes|PronType=Prs	2	conj	_	_
-7	especially	especially	ADV	RB	_	6	orphan	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	_
+6	yours	your	PRON	PRP	Number=Sing|Person=2|Poss=Yes|PronType=Prs	4	appos	_	_
+7	especially	especially	ADV	RB	_	6	advmod	_	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	_	_
 
 # sent_id = 211
