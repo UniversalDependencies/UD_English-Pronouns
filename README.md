@@ -68,6 +68,8 @@ It was simply for lack of time that the previous sentences did't also get annota
 
 In version 1.0, 57 unique sentences were created with an Independent Genitive pronoun and they were copied with all pronoun alternations to make 285 total sentences with 1695 total words. Experiments to semi-automate the expansion of the dataset are ongoing.
 
+In version 2.20, a 58th template was added with verb ellipsis in a conjunction ("The dealer cleaned his van, and the mechanic hers."), bringing the total to 290 sentences with 1760 total words. Rather than repeating one sentence with each pronoun, this template rotates the pronouns, so that each Independent Genitive pronoun contrasts with a different possessive determiner.
+
 ## Files
 
 There is only one file in the initia release, a test set:
@@ -88,6 +90,15 @@ Please cite this book if using this dataset.
 
 # Changelog
 
+* 2027-05-15 v2.20
+  * Brought the annotation in line with EWT and GUM:
+    * Removed Person=1 and Person=2 from words that agree with third-person subjects in the "mine" and "yours" variants
+    * Removed Gender=Neut from "mine", "yours", and "theirs"
+    * Added missing features: Case and Gender on "it", Number and Person on finite verbs, Voice=Pass on passive participles, Degree on adjectives, and NumForm on "one"
+    * Used the EWT policy for VerbForm=Ger versus VerbForm=Part on VBG verbs, and fixed other verb forms and XPOS tags
+  * Changed "aint" to "ain't", annotated as a multiword token with Style=Vrnc
+  * Fixed wrong heads and relations, including prepositions attached to verbs, the locative copula, the get-passive, fronted objects, and "especially hers"
+  * Added a template with verb ellipsis, sentences 286-290
 * 2021-05-15 v2.8
   * Removed Case=Gen. This feature is not documented for English and not used in the other English UD treebanks.
 * 2019-10-17 v1.0
